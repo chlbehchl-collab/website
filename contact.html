@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Atelier Noor</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500&family=Archivo:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header on-dark">
+  <a href="index.html" class="logo">Atelier <span>Noor</span></a>
+  <nav class="nav-links">
+    <a href="index.html">Home</a><a href="projects.html">Projects</a><a href="architecture.html">Architecture</a>
+    <a href="interiors.html">Interiors</a><a href="services.html">Services</a><a href="about.html">About</a><a href="contact.html" class="active">Contact</a>
+  </nav>
+  <div class="nav-right">
+    <a href="contact.html" class="btn btn-solid">Start a Project <span class="btn-arrow">→</span></a>
+    <button class="menu-toggle" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<div class="mobile-menu">
+  <a href="index.html">Home</a><a href="projects.html">Projects</a><a href="architecture.html">Architecture</a>
+  <a href="interiors.html">Interiors</a><a href="services.html">Services</a><a href="about.html">About</a><a href="contact.html">Contact</a>
+  <a href="contact.html" class="btn btn-ghost">Start a Project →</a>
+</div>
+
+<section class="page-hero">
+  <div class="container">
+    <p class="eyebrow">Get In Touch</p>
+    <h1>Let's Talk About Your Project.</h1>
+    <p class="lede">Tell us a little about what you have in mind and we'll be in touch within two working days.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container info-grid">
+    <div class="reveal">
+      <p class="eyebrow" style="margin-bottom:30px">Studio Details</p>
+      <div class="contact-info">
+        <div class="contact-info-item"><span>Address</span><p>12 Zafar Ali Road, Gulberg III<br>Lahore, Pakistan 54660</p></div>
+        <div class="contact-info-item"><span>Phone</span><p>+92 300 1234567</p></div>
+        <div class="contact-info-item"><span>Email</span><p>hello@ateliernoor.studio</p></div>
+        <div class="contact-info-item"><span>WhatsApp</span><p>+92 300 1234567</p></div>
+        <div class="contact-info-item"><span>Working Hours</span><p>Monday – Saturday, 10:00 – 19:00<br>Sunday by appointment</p></div>
+        <div class="contact-info-item">
+          <span>Follow</span>
+          <div class="footer-social" style="color:var(--ink)"><a href="#" style="color:var(--ink)">Instagram</a><a href="#" style="color:var(--ink)">Facebook</a><a href="#" style="color:var(--ink)">LinkedIn</a></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="reveal">
+      <form class="inquiry-form">
+        <div class="form-grid">
+          <div class="field"><label for="name">Full Name</label><input type="text" id="name" required></div>
+          <div class="field"><label for="email">Email</label><input type="email" id="email" required></div>
+          <div class="field"><label for="phone">Phone</label><input type="tel" id="phone"></div>
+          <div class="field">
+            <label for="type">Project Type</label>
+            <select id="type">
+              <option>Residential Architecture</option>
+              <option>Interior Design</option>
+              <option>Commercial Design</option>
+              <option>Renovation</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="field"><label for="location">Location</label><input type="text" id="location"></div>
+          <div class="field">
+            <label for="budget">Approximate Budget</label>
+            <select id="budget">
+              <option>Under PKR 5 Million</option>
+              <option>PKR 5–15 Million</option>
+              <option>PKR 15–40 Million</option>
+              <option>PKR 40 Million+</option>
+            </select>
+          </div>
+          <div class="field full"><label for="message">Message</label><textarea id="message" rows="5" required></textarea></div>
+        </div>
+        <button type="submit" class="btn btn-solid" style="margin-top:30px">Send Inquiry <span class="btn-arrow">→</span></button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="section-tight">
+  <div class="container">
+    <div class="map-frame reveal">
+      <iframe src="https://www.google.com/maps?q=Gulberg%20III%2C%20Lahore%2C%20Pakistan&output=embed" loading="lazy" title="Studio location map" allowfullscreen></iframe>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div><div class="footer-logo">Atelier Noor</div><p>A Lahore-based architecture and interior design studio creating considered spaces across Pakistan and beyond.</p></div>
+      <div class="footer-col"><h4>Navigation</h4><ul><li><a href="index.html">Home</a></li><li><a href="projects.html">Projects</a></li><li><a href="about.html">About</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div class="footer-col"><h4>Services</h4><ul><li><a href="services.html">Architectural Design</a></li><li><a href="services.html">Interior Design</a></li><li><a href="services.html">Renovation</a></li><li><a href="services.html">3D Visualization</a></li></ul></div>
+      <div class="footer-col"><h4>Contact</h4><ul><li>hello@ateliernoor.studio</li><li>+92 300 1234567</li><li>Gulberg III, Lahore, Pakistan</li></ul></div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span class="year"></span> Atelier Noor. All rights reserved.</span>
+      <div class="footer-social"><a href="#">Instagram</a><a href="#">Facebook</a><a href="#">LinkedIn</a></div>
+    </div>
+  </div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>

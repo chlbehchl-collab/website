@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gallery — Atelier Noor</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500&family=Archivo:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header on-dark">
+  <a href="index.html" class="logo">Atelier <span>Noor</span></a>
+  <nav class="nav-links">
+    <a href="index.html">Home</a><a href="projects.html">Projects</a><a href="architecture.html">Architecture</a>
+    <a href="interiors.html">Interiors</a><a href="services.html">Services</a><a href="about.html">About</a><a href="contact.html">Contact</a>
+  </nav>
+  <div class="nav-right">
+    <a href="contact.html" class="btn btn-solid">Start a Project <span class="btn-arrow">→</span></a>
+    <button class="menu-toggle" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<div class="mobile-menu">
+  <a href="index.html">Home</a><a href="projects.html">Projects</a><a href="architecture.html">Architecture</a>
+  <a href="interiors.html">Interiors</a><a href="services.html">Services</a><a href="about.html">About</a><a href="contact.html">Contact</a>
+  <a href="contact.html" class="btn btn-ghost">Start a Project →</a>
+</div>
+
+<section class="page-hero">
+  <div class="container">
+    <p class="eyebrow">Visual Archive</p>
+    <h1>Gallery</h1>
+    <p class="lede">A closer look at the details, materials and moments across our work.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="filter-bar gal-filter reveal">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="architecture">Architecture</button>
+      <button class="filter-btn" data-filter="interiors">Interiors</button>
+      <button class="filter-btn" data-filter="materials">Materials</button>
+      <button class="filter-btn" data-filter="construction">Construction</button>
+      <button class="filter-btn" data-filter="furniture">Furniture</button>
+      <button class="filter-btn" data-filter="details">Details</button>
+    </div>
+
+    <div class="gal-masonry reveal">
+      <div class="gal-item" data-category="architecture" data-lightbox="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=90&w=2000&auto=format&fit=crop"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=900&auto=format&fit=crop" alt="Villa exterior with pool"><span class="gal-tag">Architecture</span></div>
+      <div class="gal-item" data-category="interiors" data-lightbox="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=90&w=2000&auto=format&fit=crop"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=900&auto=format&fit=crop" alt="Living room interior"><span class="gal-tag">Interiors</span></div>
+      <div class="gal-item" data-category="materials details" data-lightbox="https://images.unsplash.com/photo-1613977257363-707ba9348227?q=90&w=2000&auto=format&fit=crop"><img src="https://images.unsplash.com/photo-1613977257363-707ba9348227?q=80&w=900&auto=format&fit=crop" alt="Facade material detail"><span class="gal-tag">Materials</span></div>
+      <div class="gal-item" data-category="construction" data-lightbox="https://images.unsplash.com/photo-1487958449943-2429e8be8625?q=90&w=2000&auto=format&fit=crop"><img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?q=80&w=900&auto=format&fit=crop" alt="Concrete staircase during finishing"><span class="gal-tag">Construction</span></div>
+      <div class="gal-item" data-category="interiors" data-lightbox="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?q=90&w=2000&auto=format&fit=crop"><img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?q=80&w=900&auto=format&fit=crop" alt="Bedroom interior"><span class="gal-tag">Interiors</span></div>
+      <div class="gal-item" data-category="furniture" data-lightbox="https://images.unsplash.com/photo-1493809842364-78817add7ffb?q=90&w=2000&auto=format&fit=crop"><img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?q=80&w=900&auto=format&fit=crop" alt="Custom furniture in living room"><span class="gal-tag">Furniture</span></div>
+      <div class="gal-item" data-category="architecture" data-lightbox="https://images.unsplash.com/photo-1497366811353-6870744d04b2?q=90&w=2000&auto=format&fit=crop"><img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?q=80&w=900&auto=format&fit=crop" alt="Glass office facade"><span class="gal-tag">Architecture</span></div>
+      <div class="gal-item" data-category="interiors" data-lightbox="https://images.unsplash.com/photo-1600121848594-d8644e57abab?q=90&w=2000&auto=format&fit=crop"><img src="https://images.unsplash.com/photo-1600121848594-d8644e57abab?q=80&w=900&auto=format&fit=crop" alt="Kitchen island detail"><span class="gal-tag">Interiors</span></div>
+      <div class="gal-item" data-category="details" data-lightbox="https://images.unsplash.com/photo-1600566752355-35792bedcfea?q=90&w=2000&auto=format&fit=crop"><img src="https://images.unsplash.com/photo-1600566752355-35792bedcfea?q=80&w=900&auto=format&fit=crop" alt="Bathroom fixture detail"><span class="gal-tag">Details</span></div>
+      <div class="gal-item" data-category="architecture construction" data-lightbox="https://images.unsplash.com/photo-1524230507669-5ff97982bb5e?q=90&w=2000&auto=format&fit=crop"><img src="https://images.unsplash.com/photo-1524230507669-5ff97982bb5e?q=80&w=900&auto=format&fit=crop" alt="Institutional building under natural light"><span class="gal-tag">Architecture</span></div>
+      <div class="gal-item" data-category="interiors furniture" data-lightbox="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?q=90&w=2000&auto=format&fit=crop"><img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?q=80&w=900&auto=format&fit=crop" alt="Living room seating detail"><span class="gal-tag">Furniture</span></div>
+      <div class="gal-item" data-category="materials" data-lightbox="https://images.unsplash.com/photo-1583608205776-bfd35f0d9f83?q=90&w=2000&auto=format&fit=crop"><img src="https://images.unsplash.com/photo-1583608205776-bfd35f0d9f83?q=80&w=900&auto=format&fit=crop" alt="Exterior stone and timber cladding"><span class="gal-tag">Materials</span></div>
+      <div class="gal-item" data-category="interiors" data-lightbox="https://images.unsplash.com/photo-1552566626-52f8b828add9?q=90&w=2000&auto=format&fit=crop"><img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?q=80&w=900&auto=format&fit=crop" alt="Restaurant interior"><span class="gal-tag">Interiors</span></div>
+      <div class="gal-item" data-category="construction details" data-lightbox="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=90&w=2000&auto=format&fit=crop"><img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=900&auto=format&fit=crop" alt="Staircase detail in natural light"><span class="gal-tag">Construction</span></div>
+      <div class="gal-item" data-category="interiors" data-lightbox="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?q=90&w=2000&auto=format&fit=crop"><img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?q=80&w=900&auto=format&fit=crop" alt="Kitchen interior with natural stone"><span class="gal-tag">Interiors</span></div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div><div class="footer-logo">Atelier Noor</div><p>A Lahore-based architecture and interior design studio creating considered spaces across Pakistan and beyond.</p></div>
+      <div class="footer-col"><h4>Navigation</h4><ul><li><a href="index.html">Home</a></li><li><a href="projects.html">Projects</a></li><li><a href="about.html">About</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div class="footer-col"><h4>Services</h4><ul><li><a href="services.html">Architectural Design</a></li><li><a href="services.html">Interior Design</a></li><li><a href="services.html">Renovation</a></li><li><a href="services.html">3D Visualization</a></li></ul></div>
+      <div class="footer-col"><h4>Contact</h4><ul><li>hello@ateliernoor.studio</li><li>+92 300 1234567</li><li>Gulberg III, Lahore, Pakistan</li></ul></div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span class="year"></span> Atelier Noor. All rights reserved.</span>
+      <div class="footer-social"><a href="#">Instagram</a><a href="#">Facebook</a><a href="#">LinkedIn</a></div>
+    </div>
+  </div>
+</footer>
+
+<div class="lightbox"><button class="lightbox-close">Close ✕</button><img src="" alt=""></div>
+<script src="js/main.js"></script>
+</body>
+</html>
